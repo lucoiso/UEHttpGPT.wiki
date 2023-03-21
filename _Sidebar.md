@@ -1,1 +1,1 @@
-⚠️ Work in Progress Documentation
+[OpenAI Documentation](https://platform.openai.com/docs/introduction)
